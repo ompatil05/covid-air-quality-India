@@ -2,7 +2,7 @@
 
 Exploratory analysis of AQI and pollutant data across 26 Indian cities (2015-2020), measuring how air quality changed before, during and after the 2020 lockdown.
 
-**[View Live Report](https://ompatil05.github.io/covid-air-quality-india/)**
+**[View Live Report](https://ompatil05.github.io/covid-air-quality-India/)**
 
 ## Problem Statement
 
